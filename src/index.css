@@ -1,0 +1,338 @@
+/* Reset */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:#111;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav h2{
+color:white;
+font-size:26px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:30px;
+font-size:18px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00adb5;
+}
+
+/* HERO SECTION */
+
+#home{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#f5f7fa,#c3cfe2);
+}
+
+#home h1{
+font-size:60px;
+margin-bottom:20px;
+color:#111;
+}
+
+#home p{
+font-size:20px;
+color:#333;
+}
+
+/* ABOUT SECTION */
+
+#about{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:#ffffff;
+padding:40px;
+}
+
+#about h1{
+font-size:45px;
+margin-bottom:20px;
+}
+
+#about p{
+max-width:700px;
+font-size:18px;
+line-height:1.6;
+color:#555;
+}
+
+/* CONTACT SECTION */
+
+#contact{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:#f4f4f4;
+}
+
+#contact h1{
+font-size:45px;
+margin-bottom:20px;
+}
+
+#contact p{
+font-size:18px;
+color:#555;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+nav{
+padding:20px;
+}
+
+nav a{
+margin-left:15px;
+font-size:16px;
+}
+
+#home h1{
+font-size:40px;
+}
+
+}
+
+.spotlight-card-container {
+  position: relative;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: #0f172a; /* Dark background */
+  overflow: hidden;
+  padding: 2rem;
+}
+
+.spotlight-glow {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  transition: opacity 0.3s ease;
+}
+
+.spotlight-content {
+  position: relative;
+  z-index: 2;
+}
+
+.magnetic-btn {
+  padding: 12px 24px;
+  background: #6366f1; /* Indigo color */
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.magnetic-btn:hover {
+  background: #4f46e5;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 10%;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  backdrop-filter: blur(10px); /* Gives that glassy look */
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.nav-logo a {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: white;
+  text-decoration: none;
+  letter-spacing: -1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #94a3b8; /* Slate gray */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.contact-btn {
+  /* This styling will be applied to the button inside MagneticButton */
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.marquee-container {
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+  padding: 2rem 0;
+  display: flex;
+  position: relative;
+  /* This creates the fade-out effect on the sides */
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+}
+
+.marquee-track {
+  display: flex;
+  white-space: nowrap;
+}
+
+.marquee-item {
+  font-size: 3rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3); /* Hollow text effect */
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  transition: -webkit-text-stroke 0.3s ease;
+}
+
+.marquee-item:hover {
+  -webkit-text-stroke: 1px #6366f1; /* Highlights on hover */
+}
+
+.dot {
+  margin-left: 2rem;
+  color: #6366f1;
+}
+
+.timeline-section {
+  padding: 80px 20px;
+  background: #000;
+  color: white;
+}
+
+.timeline-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+.timeline-container {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  width: 2px;
+  height: 100%;
+  background: rgba(99, 102, 241, 0.3); /* Faded Indigo */
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  width: 50%;
+  padding: 20px 40px;
+  position: relative;
+}
+
+.timeline-item.left { left: 0; text-align: right; }
+.timeline-item.right { left: 50%; text-align: left; }
+
+.timeline-dot {
+  position: absolute;
+  top: 25px;
+  width: 16px;
+  height: 16px;
+  background: #6366f1;
+  border-radius: 50%;
+  z-index: 2;
+  box-shadow: 0 0 10px #6366f1;
+}
+
+.left .timeline-dot { right: -8px; }
+.right .timeline-dot { left: -8px; }
+
+.timeline-content {
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #222;
+}
+
+.timeline-year {
+  color: #6366f1;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.marquee-container {
+  overflow: hidden;
+  width: 100%;
+  display: flex;
+}
+
+.marquee-track {
+  display: flex;
+  white-space: nowrap;
+}
+
+.marquee-item {
+  display: flex;
+  align-items: center;
+  padding: 0 2rem; /* adjust spacing as needed */
+}
