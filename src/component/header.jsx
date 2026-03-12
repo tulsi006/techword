@@ -1,7 +1,7 @@
 function Header() {
   return (
     <nav style={navStyle}>
-      <h2 style={{color:"white"}}>MyWebsite</h2>
+      <h2 style={{color:"white"}}>My new Website</h2>
 
       <div>
         <a href="#home" style={linkStyle}>Home</a>
